@@ -2,19 +2,19 @@
 
 2023/03/06
 
-## ⑴ 「Arduino IDE」 다운로드 및 설치
+## ⑴ Arduino IDE 다운로드 및 설치
 
-<img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2_01.webp"/>
+
 
 1. 웹 브라우저에서
 www.arduino.cc 
  으로 접속합니다.
 
-2. 상단의 [Software] 탭을 클릭합니다.
+2. 상단의 [Software] 탭을 클릭하세요.
 
-3. 자신의 상황에 맞는 다운로드 옵션을 클릭합니다.
+3. 자신의 상황에 맞는 다운로드 옵션을 클릭하세요.
 
-4. [Just Download] 를 2번 클릭합니다.
+4. [Just Download] 를 2번 클릭하세요.
 
 <img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_02.webp"/>
 
@@ -26,7 +26,7 @@ www.arduino.cc
 
 <img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_03.webp"/>
 
-7. [File] -> [Preferences...] 를 클릭합니다.
+7. {File} -> {Preferences...} 를 클릭하세요.
 
 8. Language 를 한국어 로 설정합니다.
 
@@ -60,7 +60,7 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 16. 웹 사이트 아래 Software 에서 본인 컴퓨터 OS에 맞는 드라이버를 다운로드 하세요.
 
-(드라이버 파일이 압축 파일이라면 소프트웨어를 사용해 압축을 해제해주세요.)
+( 드라이버 파일이 압축 파일이라면 소프트웨어를 사용해 압축을 해제해주세요. )
 
 <img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_07.webp"/>
 
@@ -74,9 +74,9 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 21. [내 컴퓨터에서 드라이버 찾아보기(R)]를 클릭하세요.
 
-22. 찾아보기를 클릭하고 ESP32 드라이버 폴더를 선택한 후 다음 버튼을 클릭하세요.
+22. [찾아보기(R)]를 클릭하고 ESP32 드라이버 폴더를 선택한 후 [다음(N)] 버튼을 클릭하세요.
 
-23. 드라이버가 설치될 때까지 기다리세요. 완료되면 닫기 버튼을 클릭하세요.
+23. 드라이버가 설치될 때까지 기다리세요. 완료되면 [닫기(C)] 버튼을 클릭하세요.
 
 ## ⑸ Ardunio IDE 에 ESP32 보드의 포트를 선택하기
 
@@ -84,14 +84,16 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 24. Arduino IDE에서 상단 툴바에 있는 보드 선택 옆에 있는 아래 방향 화살표를 클릭한 후, 보드 및 포트를 선택하세요 를 클릭하세요.
 
-25. DOIT ESP32 DEVKIT V1 을 선택하고, (USB)가 적혀 있는 시리얼 포트를 선택한 뒤, 확인 버튼을 클릭하세요.
+25. DOIT ESP32 DEVKIT V1 을 선택하고, (USB)가 적혀 있는 Serial Port를 선택한 뒤, 확인 버튼을 클릭하세요.
 
-## ⑸ Ardunio IDE 에서 Blink 예제를 ECP32에 업로드 하기
+## ⑹ Ardunio IDE 에서 Blink 예제를 ECP32에 업로드 하기
 
 <img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_09.webp"/>
 
-26. 파일 -> 예제 -> 01.Basics -> Blink
+26. {파일} -> {예제} -> {01.Basics} -> {Blink} 를 클릭하세요.
 
 27. 화살표 모양 업로드를 클릭하세요.
 
 28. 업로드가 완료되면 ECP32 보드에 파란색 LED가 1초 간격으로 깜빡입니다.
+
+( 파란색 LED는 빨간색 LED 옆에 있습니다. )
