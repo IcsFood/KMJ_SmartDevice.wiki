@@ -26,6 +26,8 @@ www.arduino.cc
 
    설치가 완료되면 마침 버튼을 클릭하세요.
 
+　
+
 ## ⑵ Ardunio IDE 에 ESP32 보드 매니저를 설정하기
 
 <img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_03.webp"/>
@@ -47,6 +49,8 @@ www.arduino.cc
 
 12. "**esp32** by Espressif Systems" 를 설치합니다.
 
+　
+
 ## ⑶ Ardunio IDE 에 ESP32 보드를 선택 하기
 
 <img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_05.webp"/>
@@ -54,6 +58,8 @@ www.arduino.cc
 13. 상단 툴바에 있는 보드 선택 옆에 있는 아래 방향 화살표를 클릭한 후, 보드 및 포트를 선택하세요 를 클릭하세요.
 
 14. "DOIT ESP32 DEVKIT V1" 을 선택하고, 확인 버튼을 클릭하세요.
+
+　
 
 ## ⑷ ESP32 보드를 컴퓨터에 연결하고, 드라이버를 설치하기
 
@@ -83,6 +89,8 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 23. 드라이버가 설치될 때까지 기다리세요. 완료되면 [닫기(C)] 버튼을 클릭하세요.
 
+　
+
 ## ⑸ Ardunio IDE 에 ESP32 보드의 포트를 선택하기
 
 <img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_08.webp"/>
@@ -90,6 +98,8 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 24. Arduino IDE에서 상단 툴바에 있는 보드 선택 옆에 있는 아래 방향 화살표를 클릭한 후, 보드 및 포트를 선택하세요 를 클릭하세요.
 
 25. "DOIT ESP32 DEVKIT V1" 을 선택하고, "**(USB)**" 가 적혀 있는 Serial Port를 선택한 뒤, 확인 버튼을 클릭하세요.
+
+　
 
 ## ⑹ Ardunio IDE 에서 Blink 예제를 ECP32에 업로드 하기
 
@@ -103,8 +113,9 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 28. 업로드가 완료되면 ECP32 보드에 파란색 LED가 1초 간격으로 깜빡입니다.
 
-   
 　　( 파란색 LED는 빨간색 LED 옆에 있습니다. )
+
+　
 
 # ★ 2주차 후기
 
