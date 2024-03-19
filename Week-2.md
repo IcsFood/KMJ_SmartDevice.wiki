@@ -4,7 +4,7 @@
 
 ## ⑴ Arduino IDE 다운로드 및 설치
 
-<img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_01.webp"/>
+<img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_001.webp"/>
 
 1. 웹 브라우저에서
 www.arduino.cc 
@@ -100,6 +100,6 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 ( 파란색 LED는 빨간색 LED 옆에 있습니다. )
 
-# 2주차 후기
+# ★ 2주차 후기
 
 이번 주는 Arduino IDE를 PC에 설치하고 ECP32 보드를 PC에 세팅해 LED가 깜빡이는 프로그램을 업로드했다. 세팅하는 데에는 큰 어려움이 없었다. 그러나 이 보고서를 작성하는 것은 ( 처음이라서 ) 힘들었다고 생각한다. 하지만 시작이 반이라는 말이 있듯이 다음 활동이 기대되는 시간이였다고 생각한다.
