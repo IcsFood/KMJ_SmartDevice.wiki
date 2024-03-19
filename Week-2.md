@@ -24,7 +24,13 @@ www.arduino.cc
 
 6. 다음 버튼을 클릭해 설치를 진행합니다. _( 광고 프로그램 없음 )_
 
-   설치가 완료되면 마침 버튼을 클릭하세요.
+<img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_11.jpg"/>
+
+　　설치가 완료되면 마침 버튼을 클릭하세요.
+
+　　Arduino IDE가 자동으로 실행됩니다.
+
+　　방화벽 관련 팝업이 표시되면 허용해주시고, 드라이버 설치 팝업 표시되면 설치해주세요.
 
 　
 
