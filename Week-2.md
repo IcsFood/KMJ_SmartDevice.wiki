@@ -2,6 +2,8 @@
 
 > **2024/03/13**
 
+***
+
 ## ⑴ Arduino IDE 다운로드 및 설치
 
 <img width="70%" src="https://github.com/IcsFood/KMJ_SmartDevice/blob/main/Week2/Week2_001.webp"/>
