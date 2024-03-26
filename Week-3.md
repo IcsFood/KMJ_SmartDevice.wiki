@@ -10,11 +10,25 @@
 
 GPIO **1\~5**, GPIO **12\~19**, GPIO **21\~23**, GPIO **25\~27**, GPIO **32**, GPIO **33**
 
-## ⑵ 아날로그 출력 알아보기
+> 아날로그 출력 자세히 알아보기
 
 아날로그 출력의 경우 PWM ( Pulse Width Modulation ) 출력 및 DAC ( Digital To Analog Converter ) 를 지원합니다.
 
 
+
+## ⑵ GPIO 입력 알아보기
+
+> 디지털 입력 알아보기
+
+### ESP32 개발키트에서 디지털 입력이 가능한 핀은 다음과 같습니다.
+
+디지털 출력이 가능한 모든 핀 및 GPIO **34\~36**, GPIO **39**
+
+> 아날로그 입력 알아보기
+
+
+
+※ Wi-Fi 를 사용하고 있으면 ADC2 채널 사용이 불가능합니다.
 
 ## ⑶ 실습 준비하기
 
@@ -22,7 +36,9 @@ GPIO **1\~5**, GPIO **12\~19**, GPIO **21\~23**, GPIO **25\~27**, GPIO **32**, G
 
 1. ESP32에 ESP32 확장 실드를 연결합니다.
 
-2. Arduino IDE 를 실행합니다.
+2. Arduino IDE 를 실행합니다. 
+
+　 ※ ESP32 실습 설정 방법은 2주차 : ESP32 개발환경 설정하기 를 참고하십시오.
 
 ## ⑷ 디지털 및 아날로그로 LED 출력하기
 
@@ -51,8 +67,6 @@ void loop() {
 
 6. 업로드가 완료되면 LED 모듈에 있는 LED가 1초 간격으로 깜빡입니다.
 
-　　( 제가 가지고 있는 LED 모듈에 문제가 있는지 LED가 켜지지 않아 실습 영상이 없는 점 양해 부탁드립니다. )
-
 > **아날로그로 LED 출력**
 
 7. Arduino IDE 에서 [Ctrl] + [N] 키를 누르세요.
@@ -80,8 +94,66 @@ void loop() {
 
 10. 업로드가 완료되면 LED 모듈에 있는 LED가 서서히 켜졌다가 서서히 꺼집니다.
 
-　　( 제가 가지고 있는 LED 모듈에 문제가 있는지 LED가 켜지지 않아 실습 영상이 없는 점 양해 부탁드립니다. )
-
 ## ⑷ 디지털 및 아날로그 입력으로 LED 켜고 끄기
 
+> 디지털 ( 버튼 모듈 ) 로 LED ON/OFF
 
+11. GPIO 33번 핀에 점퍼 케이블을 사용하여 버튼 모듈을 연결합니다.
+
+12. Arduino IDE 에서 [Ctrl] + [N] 키를 누르세요.
+
+13. 아래 코드를 Arduino IDE 에 작성합니다.
+
+<pre><code>const int buttonPin = 33;
+const int ledPin = 4;
+int buttonState = 0;
+
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  pinMode(buttonPin, INPUT);
+}
+
+void loop() {
+  buttonState = digitalRead(buttonPin);
+
+  if (buttonState == LOW) {
+    digitalWrite(ledPin, HIGH);
+    delay(500);
+  } else {
+    digitalWrite(ledPin, LOW);
+    delay(500);
+  }
+}</code></pre>
+
+14. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
+
+15. 업로드가 완료되면 버튼 모듈의 버튼을 눌러보세요. LED 모듈이 켜지거나 꺼집니다.
+
+> 아날로그 ( 가변 저항 모듈 ) 로 LED 밝기 조절
+
+16. GPIO 33번 핀에 점퍼 케이블로 연결되어 있는 버튼 모듈의 연결을 해제합니다.
+
+17. GPIO 34번 핀에 점퍼 케이블을 사용하여 가변 저항 모듈을 연결합니다.
+
+18. Arduino IDE 에서 [Ctrl] + [N] 키를 누르세요.
+
+19. 아래 코드를 Arduino IDE 에 작성합니다.
+
+<pre><code>const int potPin = 34;
+const int ledPin = 4;
+int potValue = 0;
+
+void setup() {
+  pinMode(potPin, INPUT);
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  potValue = analogRead(potPin);
+  analogWrite(ledPin, map(potValue, 0, 4095, 0, 255));
+  delay(500);
+}</code></pre>
+
+20. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
+
+21. 업로드가 완료되면 가변 저항 모듈을 돌려보세요. LED 모듈의 밝기가 조절됩니다.
