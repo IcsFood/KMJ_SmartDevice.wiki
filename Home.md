@@ -8,4 +8,6 @@
 
 [1주차 : 스마트디바이스에 대해 알아보기](https://github.com/IcsFood/KMJ_SmartDevice/wiki/Week-1) ( 2024/03/06 )
 
-[2주차 : ESP32 개발환경 설정하기](https://github.com/IcsFood/KMJ_SmartDevice/wiki/Week-2) ( 2023/03/13 )
+[2주차 : ESP32 개발환경 설정하기](https://github.com/IcsFood/KMJ_SmartDevice/wiki/Week-2) ( 2024/03/13 )
+
+[3주차 : ESP32로 GPIO 입출력하기](https://github.com/IcsFood/KMJ_SmartDevice/wiki/Week-3) ( 2024/03/20 )
