@@ -1,6 +1,6 @@
 # 3주차 : ESP32로 GPIO 입출력하기
 
-> **2024/03/20**
+> #### 2024/03/20
 
 ***
 
@@ -38,19 +38,20 @@ GPIO **1\~5**, GPIO **12\~19**, GPIO **21\~23**, GPIO **25\~27**, GPIO **32**, G
 
 2. Arduino IDE 를 실행합니다. 
 
-　 ※ ESP32 실습 설정 방법은 2주차 : ESP32 개발환경 설정하기 를 참고하십시오.
+　 ※ ESP32 실습 설정 방법은 [2주차 : ESP32 개발환경 설정하기](https://github.com/IcsFood/KMJ_SmartDevice/wiki/Week-2) 를 참고하십시오.
 
 ## ⑷ 디지털 및 아날로그로 LED 출력하기
 
 ### 준비물 : 점퍼 케이블, LED 모듈
 
-> **디지털로 LED 출력**
+> 디지털로 LED 출력
 
 3. GPIO 4번 핀에 점퍼 케이블을 사용하여 LED 모듈을 연결합니다.
 
 4. 아래 코드를 Arduino IDE 에 작성합니다.
 
-<pre><code>const int ledPin = 4;
+```
+const int ledPin = 4;
 
 void setup() {
   pinMode(ledPin, OUTPUT);
@@ -61,19 +62,21 @@ void loop() {
   delay(1000);
   digitalWrite(ledPin, LOW);
   delay(1000);
-}</code></pre>
+}
+```
 
 5. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
 
 6. 업로드가 완료되면 LED 모듈에 있는 LED가 1초 간격으로 깜빡입니다.
 
-> **아날로그로 LED 출력**
+> 아날로그로 LED 출력
 
 7. Arduino IDE 에서 [Ctrl] + [N] 키를 누르세요.
 
 8. 아래 코드를 Arduino IDE 에 작성합니다.
 
-<pre><code>const int ledPin = 4;
+```
+const int ledPin = 4;
 
 void setup() {
   pinMode(ledPin, OUTPUT);
@@ -88,7 +91,8 @@ void loop() {
     analogWrite(ledPin, i);
     delay(15);
   }
-}</code></pre>
+}
+```
 
 9. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
 
@@ -104,7 +108,8 @@ void loop() {
 
 13. 아래 코드를 Arduino IDE 에 작성합니다.
 
-<pre><code>const int buttonPin = 33;
+```
+const int buttonPin = 33;
 const int ledPin = 4;
 int buttonState = 0;
 
@@ -123,7 +128,8 @@ void loop() {
     digitalWrite(ledPin, LOW);
     delay(500);
   }
-}</code></pre>
+}
+```
 
 14. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
 
@@ -139,7 +145,8 @@ void loop() {
 
 19. 아래 코드를 Arduino IDE 에 작성합니다.
 
-<pre><code>const int potPin = 34;
+```
+const int potPin = 34;
 const int ledPin = 4;
 int potValue = 0;
 
@@ -152,7 +159,8 @@ void loop() {
   potValue = analogRead(potPin);
   analogWrite(ledPin, map(potValue, 0, 4095, 0, 255));
   delay(500);
-}</code></pre>
+}
+```
 
 20. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
 
