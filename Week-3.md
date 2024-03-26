@@ -40,7 +40,7 @@
 
 　 ※ ESP32 실습 설정 방법은 [2주차 : ESP32 개발환경 설정하기](https://github.com/IcsFood/KMJ_SmartDevice/wiki/Week-2) 를 참고하십시오.
 
-## ⑷ 디지털 및 아날로그로 LED 출력하기
+## ⑷ 디지털 및 아날로그로 LED 켜고 끄기
 
 **준비물 : 점퍼 케이블, LED 모듈**
 
