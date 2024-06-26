@@ -141,6 +141,8 @@ void loop() {
 
 15. 업로드가 완료되면 버튼 모듈의 버튼을 눌러보세요. LED 모듈이 켜지거나 꺼집니다.
 
+![Honeycam 2024-06-26 23-55-39](https://github.com/IcsFood/KMJ_SmartDevice/assets/164013272/9ab3de6f-751c-4ec8-8c93-efc2e8a1c49e)
+
 > 아날로그 ( 가변 저항 모듈 ) 로 LED 밝기 조절
 
 16. GPIO 33번 핀에 점퍼 케이블로 연결되어 있는 버튼 모듈의 연결을 해제합니다.
@@ -171,3 +173,6 @@ void loop() {
 20. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
 
 21. 업로드가 완료되면 가변 저항 모듈을 돌려보세요. LED 모듈의 밝기가 조절됩니다.
+
+[Honeycam 2024-06-26 23-56-47.webm](https://github.com/IcsFood/KMJ_SmartDevice/assets/164013272/aa97b2fe-0bc9-447c-a77f-139e4e3d0495)
+
