@@ -53,6 +53,8 @@
 
 6. 터미널을 통해 ESP32와 스마트폰에 메시지를 보낼 수 있습니다.
 
+
+
 ## ⑷ BLE로 스마트폰을 통해 REG LED 색상 변경하기
 
 **준비물 : ESP32 확장실드, 점퍼 케이블, RGB LED 모듈 **
@@ -60,6 +62,8 @@
 1. GPIO 4번 핀에 점퍼 케이블을 사용하여 RGB LED 모듈을 연결합니다.
 
 2. Arduino IDE 에서 [Ctrl] + [N] 키를 누르세요.
+
+![20240619_134333](https://github.com/IcsFood/KMJ_SmartDevice/assets/164013272/8f01bf30-208b-4b14-943a-e060136d6930)
 
 3. 아래 코드를 Arduino IDE 에 작성합니다.
 
@@ -167,3 +171,5 @@ void loop() {
 6. nRF Connect for Mobile 앱을 실행한 후 ESP32에 연결하세요.
 
 7. RGB 값을 전송해서 RGB LED 모듈의 색을 변경할 수 있습니다.
+
+[Honeycam 2024-06-27 00-00-27.webm](https://github.com/IcsFood/KMJ_SmartDevice/assets/164013272/9b09f968-8c5a-4460-9120-67ccd46c7758)
