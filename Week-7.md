@@ -188,7 +188,7 @@ void loop() {
 
 5. 웹브라우저에 해당 IP 주소를 입력하면, ESP32 웹서버에 접속됩니다.
 
-┖　ESP32 내장 LED의 상태 확인과 LED ON/OFF 버튼을 통해 제어할 수 있습니다. 
+　　ESP32 내장 LED의 상태 확인과 LED ON/OFF 버튼을 통해 제어할 수 있습니다. 
 
 [Honeycam 2024-06-27 06-21-25.webm](https://github.com/IcsFood/KMJ_SmartDevice/assets/164013272/e73701f8-aeb2-4b26-9b4e-1af8b33b45ea)
 
@@ -439,6 +439,14 @@ void loop(){
 
 14. 웹브라우저에 해당 IP 주소를 입력하면, ESP32 웹서버에 접속됩니다.
 
-┖　현재 온도와 습도가 웹서버에 표시됩니다.
+　　현재 온도와 습도가 웹서버에 표시됩니다.
 
 ![image](https://github.com/IcsFood/KMJ_SmartDevice/assets/164013272/12d33ccd-a37e-43b7-9720-d116e0a66fa7)
+
+# ★ 7주차 후기
+
+ECP32 보드에 연결된 센서를 웹서버를 통해 제어하는 프로그램을 업로드했다.
+
+스마트디바이스의 센서를 웹서버를 사용하여 제어하는 과정이 신기했던 것 같다.
+
+스마트디바이스의 센서를 사용해 다양하게 활용할 수 있을 것 같다.
