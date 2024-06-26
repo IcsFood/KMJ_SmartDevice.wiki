@@ -176,3 +176,8 @@ void loop() {
 
 [Honeycam 2024-06-26 23-56-47.webm](https://github.com/IcsFood/KMJ_SmartDevice/assets/164013272/aa97b2fe-0bc9-447c-a77f-139e4e3d0495)
 
+# ★ 3주차 후기
+
+이번 주는 ECP32 보드에 LED 모듈을 연결해서 작동하는 프로그램을 업로드했다. 세팅하는 데에 LED 모듈 작동이 잘 안되어 힘들었다.
+
+하지만 버튼이랑 저항 모듈로 LED 모듈을 컨트롤하는 것은 재밌었다고 생각한다.
