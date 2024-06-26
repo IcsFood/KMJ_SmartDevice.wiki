@@ -38,7 +38,7 @@
 
 ※ 단, 4~5번째 줄은 Wi-Fi SSID, PW 입력
 
-`
+``
 #include <WiFi.h>        // WiFi 라이브러리를 포함합니다.
 #include <WebServer.h>   // WebServer 라이브러리를 포함합니다.
 
@@ -79,8 +79,7 @@ void setup() {
 void loop() {
   server.handleClient();                         // 클라이언트의 요청을 처리합니다.
 }
-
-`
+``
 
 2. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
 
@@ -99,13 +98,13 @@ void loop() {
 
 1. 위의 코드 중 9 ~ 11줄을 아래와 같이 수정합니다.
 
-`
+``
 void handleRoot() {
   String htmlResponse = // 클라이언트에게 보낼 응답을 작성
   "<html><body><h1 style='color:blue;font-size:24px;'>Hello, World!</h1><h1 style='color:green;font-size:20px;'>from ESP32</h1></body></html>";
   server.send(200, "text/html", htmlResponse);   // "/" 경로에 대한 요청을 처리하는 핸들러 함수입니다.
 }
-`
+``
 
 2. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
 
