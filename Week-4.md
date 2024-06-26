@@ -23,7 +23,15 @@
 
 ## ⑵ 실습 준비하기
 
-**준비물 : ESP32 **
+**준비물 : ESP32, 스마트폰 **
+
+1. 스마트폰을 인터넷에 연결합니다.
+
+2. 스마트폰에 아래의 앱을 설치합니다.
+
+　 ※ 블루투스 ( 클래식 ) 연결 : [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal&pcampaignid=web_share) 앱
+
+　 ※ BLE 연결 : [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&pcampaignid=web_share) 앱
 
 1. Arduino IDE 를 실행합니다. 
 
@@ -37,11 +45,9 @@
 
 3. 업로드가 완료되면 스마트폰을 블루투스를 통해 ESP32에 연결하세요.
 
-4. [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal&pcampaignid=web_share) 를 설치하세요.
+4. Serial Bluetooth Terminal 앱을 실행한 후 ESP32에 연결하세요.
 
-5. Serial Bluetooth Terminal 앱을 실행한 후 ESP32에 연결하세요.
-
-6. {도구} -> {시리얼 모니터} 를 클릭하세요.
+5. {도구} -> {시리얼 모니터} 를 클릭하세요.
 
 6. 터미널을 통해 ESP32와 스마트폰에 메시지를 보낼 수 있습니다.
 
@@ -49,11 +55,11 @@
 
 **준비물 : ESP32 확장실드, 점퍼 케이블, RGB LED 모듈 **
 
-7. GPIO 4번 핀에 점퍼 케이블을 사용하여 RGB LED 모듈을 연결합니다.
+1. GPIO 4번 핀에 점퍼 케이블을 사용하여 RGB LED 모듈을 연결합니다.
 
-8. Arduino IDE 에서 [Ctrl] + [N] 키를 누르세요.
+2. Arduino IDE 에서 [Ctrl] + [N] 키를 누르세요.
 
-9. 아래 코드를 Arduino IDE 에 작성합니다.
+3. 아래 코드를 Arduino IDE 에 작성합니다.
 
 ```
 //라이브러리를 가져옵니다.
@@ -152,12 +158,10 @@ void loop() {
 }
 ```
 
-10. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
+4. 오른쪽 화살표 ( → ) 모양 업로드를 클릭하세요.
 
-11. 업로드가 완료되면 스마트폰을 블루투스를 통해 ESP32에 연결하세요.
+5. 업로드가 완료되면 스마트폰을 블루투스를 통해 ESP32에 연결하세요.
 
-12. [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&pcampaignid=web_share) 를 설치하세요.
+6. nRF Connect for Mobile 앱을 실행한 후 ESP32에 연결하세요.
 
-13. nRF Connect for Mobile 앱을 실행한 후 ESP32에 연결하세요.
-
-14. RGB 값을 전송해서 RGB LED 모듈의 색을 변경할 수 있습니다.
+7. RGB 값을 전송해서 RGB LED 모듈의 색을 변경할 수 있습니다.
